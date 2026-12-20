@@ -1,0 +1,1 @@
+export const accent="#224ba0",description="Meter usage, review allowances and reconcile monthly invoices.",metrics=[{"name":"Plans","path":"subscriptions.contracts"},{"name":"Usage batches","path":"metering.events"},{"name":"Statements","path":"invoicing.invoices"}]
